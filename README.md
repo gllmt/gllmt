@@ -1,11 +1,18 @@
 # Hi, I'm Pierre 👋
 
-**Senior Frontend Engineer** [@Cozynergy](https://github.com/cozynergy) · 10+ years building and shipping fast custom web apps.
-Frontend is my home base (React, Next.js, TypeScript), but I work across the stack: at Cozynergy I also ship Node.js, PHP, and Python in production (RAG workflows, GraphQL APIs, real-time chat, SSO). Based in France.
+**Senior Software Engineer** [@Cozynergy](https://github.com/cozynergy) · React, Next.js, TypeScript · Based in France · [pierreguillemot.com](https://www.pierreguillemot.com)
 
-I like interfaces that stay quick under real load, code that's still easy to read six months later, and side projects that solve a problem I actually have.
+I design and build modern, fast, durable web products, from the interface to the APIs and AI agent integration. I've been building web apps for 10+ years, and I still care about code that's easy to read six months later.
 
-🌐 [pierreguillemot.com](https://www.pierreguillemot.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/gllmt/)
+At Cozynergy, I lead development on products for the energy renovation sector, with a focus on architecture and user experience. I also ship Node.js, PHP and Python in production (RAG workflows, GraphQL APIs, real-time chat, SSO).
+
+I work with Codex and Claude Code every day, and I build CLI tools and automations that save the team time.
+
+## On X
+
+I'm very active on X (7,500+ followers), where I test AI models and coding agents on real projects and share what works, what doesn't, and what it costs. I post mostly in French.
+
+[![Follow @pgllmt on X](https://img.shields.io/badge/Follow_@pgllmt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pgllmt)
 
 ## Stack
 
@@ -29,9 +36,7 @@ I like interfaces that stay quick under real load, code that's still easy to rea
 
 **[open-poker-planning](https://github.com/gllmt/open-poker-planning)**: real-time planning poker for agile teams. No login, token-based rooms, live sync across everyone in the room. Built with the Next.js App Router and Convex.
 
-**[FrameWatch](https://github.com/gllmt/FrameWatch)**: browser extension that overlays a minimal in-page HUD with live video playback quality metrics. WXT, React, TypeScript, Shadow DOM isolation, EN/FR.
-
-**[macos-perf-audit](https://github.com/gllmt/macos-perf-audit)**: CLI that audits Apple Silicon Mac performance (CPU, memory, disk I/O, GPU power) and writes a structured JSON report with anomalies and optimization hints.
+**[shared-skills](https://github.com/gllmt/shared-skills)**: reusable skills for Codex and Claude Code. The first one audits a repo's agent instructions (AGENTS.md, CLAUDE.md) to find gaps, errors and repetition.
 
 ## Open source
 
@@ -39,6 +44,7 @@ I like interfaces that stay quick under real load, code that's still easy to rea
 
 ## Say hi
 
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/pgllmt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gllmt/)
 [![Website](https://img.shields.io/badge/pierreguillemot.com-000000?style=flat-square&logo=aboutdotme&logoColor=white)](https://www.pierreguillemot.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@pierreguillemot.com)
